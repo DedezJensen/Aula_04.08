@@ -1,5 +1,10 @@
-
-
+body {
+    background-color: blueviolet;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
 
 main {
     background-color: lightblue;
@@ -7,28 +12,27 @@ main {
     padding: 20px;
     display: flex;
     justify-content: space-around;
+    gap: 8px;
+    min-height: 80vh;
 
 }
 
-
 form {
-    background-color: lightsteelblue;
+    background-color: blueviolet;
     border-radius: 20px;
     padding: 20px;
     margin: 30px;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 8px;
+    gap: 10px;
 
 }
 
 #conteinerEsquerdo {
     display: flex;
     flex-direction: center;
-    background-color: lightslategrey;
     border-radius: 20px;
-    margin: 20px;
     flex: 1;
     flex-direction: column;
     justify-content: center;
@@ -38,13 +42,15 @@ form {
 
 #conteinerDireito {
     flex-direction: center;
-    background-color: purple;
     border-radius: 20px;
-    margin: 20px;
     flex: 1;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+
+    background-image: url('./assets/images\ \(3\).jpg');
+    /*altere para o caminho relativo da sua imagem*/
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
 }
 
 .inputFormInscrição {
@@ -52,4 +58,26 @@ form {
     border: none;
     border-radius: 8px;
     text-align: center;
+    width: 340px;
+    height: 36px;
+}
+
+.botaoDoFormulario {
+    background-color: rgb(97, 149, 245);
+    border-radius: 12px ;
+    border: none;
+    width: 160px;
+    height: 24px;
+    cursor: pointer;
+    font-weight: 800;
+
+}
+
+footer {
+    text-align: center;
+    background-color: grey;
+    border-radius: 20px;
+    margin-top: 10px;
+    color: aliceblue;
+    height: 15vh;
 }
